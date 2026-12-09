@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171421">
+  <meta name="description" content="Light four little gingerbread houses in this snowy Guildmas village.">
+  <title>Sugarplum Hollow · Guildmas Stop O</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="village.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <span class="brand"><span class="brand-mark" aria-hidden="true">✳</span> GUILDMAS <span class="divider">/</span> WINTER EXPRESS</span>
+      <span class="stop">STOP O <span>✧</span> DEC 04</span>
+    </header>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="eyebrow"><span></span> POSTCARD NO. 04 <span></span></p>
+        <h1 id="title">Sugarplum <em>Hollow</em></h1>
+        <p class="subtitle">A tiny gingerbread village at the end of the winter line.</p>
+      </div>
+      <div class="meter">
+        <p class="eyebrow">✦ <span class="meter-label">WINDOW WATCH</span></p>
+        <p id="count"><strong>0</strong> / 4 <span>HOUSES LIT</span></p>
+        <div class="meter-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+    <section class="postcard" aria-label="Interactive gingerbread village">
+      <div class="scene">
+        <svg id="village" viewBox="0 0 1120 470" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#201b38"/><stop offset="1" stop-color="#63435f"/></linearGradient>
+            <linearGradient id="snowbank" x2="0" y2="1"><stop stop-color="#b79ab6"/><stop offset="1" stop-color="#655170"/></linearGradient>
+            <linearGradient id="cookie" x2="0" y2="1"><stop stop-color="#bc704a"/><stop offset="1" stop-color="#78434a"/></linearGradient>
+            <radialGradient id="halo"><stop stop-color="#ffcf87" stop-opacity=".64"/><stop offset="1" stop-color="#ffb46b" stop-opacity="0"/></radialGradient>
+            <radialGradient id="moon-halo"><stop stop-color="#f9c7ab" stop-opacity=".35"/><stop offset="1" stop-color="#f9c7ab" stop-opacity="0"/></radialGradient>
+            <pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(34)"><rect width="12" height="12" fill="#ffe6d8"/><rect width="5" height="12" fill="#ec797e"/></pattern>
+            <g id="pine"><path fill="#3f354f" d="M0 0 16 32 9 30 23 53 15 51 30 78H-30l15-27-8 2L-9 30l-7 2Z"/><path fill="none" stroke="#aa8da9" stroke-width="2" stroke-linecap="round" d="m0 3 13 24m-21 5-10 17m30 0 13 24"/><path stroke="#594358" stroke-width="5" d="M0 78v9"/></g>
+            <g id="cane"><path d="M0 42V6c0-12 16-12 16 0v4" fill="none" stroke="#634252" stroke-width="10" stroke-linecap="round"/><path d="M0 42V6c0-12 16-12 16 0v4" fill="none" stroke="url(#stripe)" stroke-width="7" stroke-linecap="round"/></g>
+            <g id="mint"><circle r="12" fill="#fff1de" stroke="#7e4451" stroke-width="2"/><path fill="#de727e" d="M0 0C3-4 1-9-1-11a11 11 0 0 1 10 4C8-4 4-2 0 0c4 3 9 1 11-1a11 11 0 0 1-4 10C4 8 2 4 0 0c-3 4-1 9 1 11A11 11 0 0 1-9 7c1-3 5-5 9-7-4-3-9-1-11 1a11 11 0 0 1 4-10c3 1 5 5 7 9Z"/></g>
+            <path id="star" d="M0-11 2-2 11 0 2 2 0 11-2 2-11 0-2-2Z"/>
+          </defs>
+          <rect width="1120" height="470" fill="url(#sky)"/>
+          <circle cx="894" cy="95" r="111" fill="url(#moon-halo)"/>
+          <circle cx="894" cy="95" r="39" fill="#ffe1c4"/>
+          <path fill="#efd0bb" opacity=".75" d="M869 87a7 7 0 1 0 3 13 7 7 0 0 1-3-13m31 18a10 10 0 1 0 12 12 10 10 0 0 1-12-12m7-33a6 6 0 1 0 7 7 6 6 0 0 1-7-7"/>
+          <g id="stars"></g>
+          <path fill="#443653" d="M0 275 91 198l38 26 89-72 35 24 110-89 84 67 33-19 74 67 98-87 123 96 51-33 81 50 63-49 150 75v215H0Z"/>
+          <path fill="#79617c" d="m285 151 78-64 84 67-34-16-18 4-32-23-23 22-12-5Zm311 25 56-61 81 63-47-23-19 3-16-19-16 16-8-4Z"/>
+          <path fill="#665070" d="M0 303q100-87 233-34t254-23q90-62 192 6t242-4q114-48 199 16v206H0Z"/>
+          <g id="forest"></g>
+          <path fill="url(#snowbank)" d="M0 340q93-34 182-26 142 9 235 12 134 4 210-22 130-45 246-2 98 39 247 17v151H0Z"/>
+          <path fill="#c5a6bd" opacity=".48" d="M0 398q137-50 289-37 180 14 266 16 114 3 250-19 143-25 315 26v86H0Z"/>
+          <path d="M0 421q218 54 433-16 110-38 192 2t249 27q126-27 246-9" fill="none" stroke="#f4ced3" stroke-width="3" opacity=".55"/>
+          <path d="M0 443q202 40 426-23 109-29 197 9t257 32q147-29 240-16" fill="none" stroke="#8c6d90" stroke-width="2" opacity=".7"/>
+          <g id="houses"></g>
+          <g id="snow"></g>
+        </svg>
+        <div class="scene-label"><span class="live-dot"></span> LIVE FROM THE HOLLOW</div>
+        <div class="scene-stamp" aria-hidden="true"><span>THE WINTER LINE</span><b>O</b><span>GUILDMAS</span></div>
+      </div>
+      <div class="instructions">
+        <p id="status" role="status">Tap a cottage or use the buttons below to light its windows.</p>
+        <button id="reset" type="button">↻ <span>Reset lights</span></button>
+      </div>
+    </section>
+    <nav id="cottages" aria-label="Cottage lights"></nav>
+    <footer><a href="https://factory.com/guildmas/stops/o">GUILDMAS STOP O</a><span>✦</span><span>BEST SERVED WITH HOT COCOA</span></footer>
+  </main>
+</body>
+</html>
